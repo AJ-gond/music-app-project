@@ -1,0 +1,124 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+html, body
+{
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    font-weight: bold;
+    
+}
+a{
+    text-decoration: none;
+}
+#logo{
+    height:6rem;
+    width: 100%;
+    font-family: "Impact", Times, serif;
+    background-color:darkolivegreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:4rem;
+    color: goldenrod;
+    border: 1px solid wheat;
+}
+#patti{
+     width: 100%;
+    height: 2.5rem;
+    background-color: rgb(37, 18, 18);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+#menu-btn{
+    font-size: 1.3rem; 
+}
+#navbar{
+    width: 20rem;
+    height: 100%;
+    background-color: rgba(54, 7, 7, 0.821);
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    transform:translateX(-180%);
+    transition: transform 0.3s ease;
+
+}
+
+
+#navbar a{
+    width: 100%;
+    height: 1.7rem;
+    font-size: 1.5rem;
+    letter-spacing: 0.1rem;
+    border: 1px solid wheat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(242, 245, 248);
+    margin: 3px;
+    margin-top: 1rem;
+}
+#navbar.open{
+    transform: translateX(0);
+}
+#search-Btn{
+  border: 1px solid #555;   /* charo taraf border */
+  background:rgb(241, 237, 237); /* andar ka color hataya */
+  padding: 8px 10px;        /* icon ke aas-paas space */
+  border-radius: 0.4rem;       /* corners round */
+  cursor: pointer;          /* hand icon */
+  font-size: 12px;          /* icon size */
+  margin-right: 2rem;
+  }
+#contant{
+    position: absolute;   
+    opacity: 0;
+   background-color: rgba(231, 209, 209, 0.975);
+   display: flex;
+   justify-content: center;
+}
+#search-nav{
+    height: 3rem;
+    width: 100%;
+    background-color: rgba(240, 153, 153, 0.975);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+   
+}
+#contant.open{
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  inset: 6rem auto 0rem auto;
+  opacity: 1;
+  display: flex;
+  justify-content: center;
+} 
+#for-search{
+    background-color: rgb(165, 169, 173);
+    font-size: 1.4rem;
+    border-radius: 0.4rem;
+}
+#search-nav div {
+    margin: 0 auto; /* 👈 ye search div ko center me laayega */
+    display: flex;
+    align-items: center;
+    gap: 0.2rem; /* input aur search button ke beech spacing */
+}
+
+  #search-nav input[type="search"]{
+    font-size: 1.4rem;
+    border: none;
+  }
+  #close-btn{
+    font-size: 1.5rem;
+    
+    cursor: pointer;
+    border-radius: 0.4rem;
+  }
